@@ -6,8 +6,8 @@
       "id": "recent",
       "url": "data/mnq-1m-recent.json",
       "label": "Last 90 days · 88k bars",
-      "from": 1788396720,
-      "to": 1796172720,
+      "from": 1788483480,
+      "to": 1796259480,
       "bars": 87556
     },
     {
@@ -53,18 +53,18 @@
     {
       "id": "2026",
       "url": "data/mnq-1m-bars-2026.json",
-      "label": "2026 · 326k bars",
+      "label": "2026 · 328k bars",
       "from": 1767308400,
-      "to": 1796172720,
-      "bars": 326183
+      "to": 1796259480,
+      "bars": 327569
     },
     {
       "id": "full",
       "url": "",
-      "label": "Full history · 2.09M bars",
+      "label": "Full history · 2.10M bars",
       "from": 1609714800,
-      "to": 1796172720,
-      "bars": 2094883,
+      "to": 1796259480,
+      "bars": 2096269,
       "parts": [
         "2021",
         "2022",
